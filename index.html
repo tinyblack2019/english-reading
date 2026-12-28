@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF8EE">
+  <meta name="description" content="小朋友的英文绘本精读乐园：绘本书架、跟读录音、单词学习、闯关测验、错题集、知识清单、能力手册，还有积分与宠物乐园。">
+  <title>英文绘本精读乐园</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23FFB3C7'/%3E%3Cellipse cx='50' cy='58' rx='27' ry='22' fill='%23F27A9B'/%3E%3Cellipse cx='40' cy='56' rx='6' ry='9' fill='%237A3B4D'/%3E%3Cellipse cx='60' cy='56' rx='6' ry='9' fill='%237A3B4D'/%3E%3Ccircle cx='27' cy='32' r='8' fill='%23F27A9B'/%3E%3Ccircle cx='73' cy='32' r='8' fill='%23F27A9B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/library" aria-label="英文绘本精读乐园 书架">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="42" height="42" role="img">
+            <circle cx="32" cy="32" r="30" fill="#FFE1EA"/>
+            <ellipse cx="32" cy="37" rx="17" ry="14" fill="#F47E9F"/>
+            <ellipse cx="26.5" cy="36" rx="3.6" ry="5.6" fill="#7B3348"/>
+            <ellipse cx="37.5" cy="36" rx="3.6" ry="5.6" fill="#7B3348"/>
+            <circle cx="17" cy="20" r="5.5" fill="#F47E9F"/>
+            <circle cx="47" cy="20" r="5.5" fill="#F47E9F"/>
+            <path d="M12 13c4-7 11-10 20-10s16 3 20 10" fill="none" stroke="#FFC94A" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>英文绘本精读乐园</strong>
+          <small>Read · Speak · Play · Grow</small>
+        </span>
+      </a>
+
+      <nav class="main-nav global-nav" aria-label="主导航">
+        <a href="#/library" data-nav="library" class="nav-link">📚 <span>绘本书架</span></a>
+        <a href="#/pet" data-nav="pet" class="nav-link">🐾 <span>宠物乐园</span></a>
+      </nav>
+
+      <button type="button" class="stars-chip" data-go="pet" title="我的积分，点击去宠物乐园">
+        <span class="stars-ico">⭐</span><span class="js-stars">0</span><small>积分</small>
+      </button>
+    </div>
+    <div class="book-tabs" id="book-tabs" hidden></div>
+  </header>
+
+  <main id="main" class="app-main" tabindex="-1">
+    <section class="view" id="view-library" hidden></section>
+    <section class="view" id="view-pet" hidden></section>
+    <section class="view" id="view-book-home" hidden></section>
+    <section class="view" id="view-book-read" hidden></section>
+    <section class="view" id="view-book-vocab" hidden></section>
+    <section class="view" id="view-book-quiz" hidden></section>
+    <section class="view" id="view-book-mistakes" hidden></section>
+    <section class="view" id="view-book-knowledge" hidden></section>
+    <section class="view" id="view-book-workbook" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>英文绘本精读乐园</strong> · 为小朋友自制 · 绘本图文版权归原作者与出版社所有，仅供家庭学习使用</p>
+    <p class="footer-sub">学习记录、积分与宠物都只保存在本机浏览器中；录音只在本机回放，不会上传。</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="books/mercy-watson-01/book.js"></script>
+  <script src="books/mercy-watson-02/book.js"></script>
+  <script src="books/mercy-watson-04/book.js"></script>
+  <script src="books/mercy-watson-05/book.js"></script>
+  <script src="books/mercy-watson-06/book.js"></script>
+  <script src="books/mercy-watson-01/knowledge.js"></script>
+  <script src="books/mercy-watson-01/workbook.js"></script>
+  <script src="books/mercy-watson-02/knowledge.js"></script>
+  <script src="books/mercy-watson-02/workbook.js"></script>
+  <script src="books/mercy-watson-04/knowledge.js"></script>
+  <script src="books/mercy-watson-04/workbook.js"></script>
+  <script src="books/mercy-watson-05/knowledge.js"></script>
+  <script src="books/mercy-watson-05/workbook.js"></script>
+  <script src="books/mercy-watson-06/knowledge.js"></script>
+  <script src="books/mercy-watson-06/workbook.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/library.js"></script>
+  <script src="assets/js/reader.js"></script>
+  <script src="assets/js/study.js"></script>
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>
